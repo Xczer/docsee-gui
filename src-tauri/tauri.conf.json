@@ -1,0 +1,43 @@
+{
+  "$schema": "https://schema.tauri.app/config/2",
+  "productName": "DocSee",
+  "version": "1.0.0",
+  "identifier": "com.docsee.app",
+  "build": {
+    "beforeDevCommand": "bun run dev",
+    "devUrl": "http://localhost:1420",
+    "beforeBuildCommand": "bun run build",
+    "frontendDist": "../build"
+  },
+  "app": {
+    "windows": [
+      {
+        "title": "DocSee",
+        "width": 1280,
+        "height": 800,
+        "minWidth": 900,
+        "minHeight": 600,
+        "decorations": true
+      }
+    ],
+    "security": {
+      "csp": null
+    }
+  },
+  "bundle": {
+    "active": true,
+    "targets": "all",
+    "icon": [
+      "icons/32x32.png",
+      "icons/128x128.png",
+      "icons/128x128@2x.png",
+      "icons/icon.icns",
+      "icons/icon.ico"
+    ],
+    "resources": [],
+    "copyright": "© 2025 Docsee. All rights reserved.",
+    "category": "DeveloperTool",
+    "shortDescription": "A desktop GUI for managing Docker",
+    "longDescription": "DocSee is a desktop app for managing Docker without living in the terminal. Browse containers, images, volumes and networks, tail logs, open a shell, watch live CPU/memory graphs, and run Compose projects. Built with Tauri and SvelteKit so it stays light and native instead of shipping a whole browser."
+  }
+}
